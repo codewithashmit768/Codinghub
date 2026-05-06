@@ -1,0 +1,190 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+
+body {
+  background-color: #0f0f0f;
+  color: white;
+  font-family: Arial, sans-serif;
+}
+
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #1a1a1a;
+  padding: 16px 40px;
+  border-bottom: 2px solid #3b82f6;
+}
+
+.logo {
+  font-size: 22px;
+  color: white;
+}
+
+.logo span {
+  color: #3b82f6;
+}
+
+.back-btn {
+  color: #aaa;
+  text-decoration: none;
+  font-size: 14px;
+  padding: 8px 16px;
+  border-radius: 8px;
+}
+
+.back-btn:hover {
+  color: #3b82f6;
+  border-color: #3b82f6;
+}
+
+
+.lang-bar {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 20px 40px;
+  background-color: #1a1a1a;
+  border-bottom: 1px solid #333;
+}
+
+.lang-bar span {
+  font-size: 36px;
+}
+
+.lang-bar h2 {
+  font-size: 22px;
+}
+
+.lang-bar p {
+  font-size: 13px;
+  color: #aaa;
+}
+
+
+.main {
+  display: grid;
+  grid-template-columns: 1fr 320px;
+  gap: 0;
+  height: calc(100vh - 140px);
+}
+
+
+.player {
+  padding: 28px;
+  overflow-y: auto;
+  border-right: 1px solid #333;
+}
+
+.video-box {
+  position: relative;
+  width: 100%;
+  padding-bottom: 56.25%;
+  border-radius: 12px;
+  overflow: hidden;
+  margin-bottom: 20px;
+}
+
+.video-box iframe {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  border: none;
+}
+
+.player h3 {
+  font-size: 18px;
+  margin-bottom: 8px;
+}
+
+.player p {
+  font-size: 13px;
+  color: #aaa;
+}
+
+.playlist {
+  background-color: #1a1a1a;
+  overflow-y: auto;
+}
+
+.playlist h4 {
+  padding: 16px 20px;
+  font-size: 15px;
+  color: #3b82f6;
+  border-bottom: 1px solid #333;
+}
+
+.playlist-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 14px 16px;
+  cursor: pointer;
+  border-bottom: 1px solid #222;
+  transition: background 0.2s;
+}
+
+.playlist-item:hover {
+  background-color: #222;
+}
+
+.playlist-item.active {
+  background-color: #1e3a5f;
+  border-left: 3px solid #3b82f6;
+}
+
+.item-num {
+  font-size: 12px;
+  color: #aaa;
+  min-width: 24px;
+}
+
+.item-title {
+  font-size: 13px;
+  line-height: 1.4;
+  flex: 1;
+}
+
+.playlist-item.active .item-title {
+  color: #60a5fa;
+}
+
+.item-dur {
+  font-size: 11px;
+  color: #aaa;
+}
+
+footer {
+  text-align: center;
+  padding: 20px;
+  color: #aaa;
+  font-size: 13px;
+  border-top: 1px solid #333;
+}
+
+@media (max-width: 768px) {
+  .main {
+    grid-template-columns: 1fr;
+    height: auto;
+  }
+  .player {
+    border-right: none;
+  }
+  .playlist {
+    height: 350px;
+  }
+  nav {
+    padding: 16px 20px;
+  }
+  .lang-bar {
+    padding: 16px 20px;
+  }
+}

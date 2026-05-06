@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Coding Hub - Videos</title>
+  <link rel="stylesheet" href="video.css">
+</head>
+<body>
+
+  <nav>
+    <a href="index.html" style="text-decoration: none; color: inherit;">
+    <h2 class="logo">Coding<span>Hub</span></h2>
+    </a>
+    <a href="index.html" class="back-btn">Home</a>
+  </nav>
+  <div class="lang-bar">
+    <span id="lang-icon">🌐</span> 
+    <div>
+      <h2 id="lang-title">HTML</h2>
+      <p id="lang-desc">Loading...</p>
+    </div>
+  </div>
+  <div class="main">
+    <div class="player">
+      <div class="video-box">
+        <iframe id="player" src="" allowfullscreen></iframe>
+      </div>
+      <h3 id="video-title">Select a video from the playlist</h3>
+      <p id="video-meta"></p>
+    </div>
+    <div class="playlist">
+      <h4>📋 Playlist</h4>
+      <div id="playlist-items"></div>
+    </div>
+
+  </div>
+  <footer>
+    <p>Coding Hub for CSE students</p>
+  </footer>
+
+  <script src="video.js"></script>
+</body>
+</html>
